@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "robotiq"
+version = "0.1.0"
+description = "Python driver to control Robotiq grippers (2F-85, 2F-140, Hand-E) via Modbus RTU"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.7"
+keywords = ["robotiq", "gripper", "modbus", "rtu", "serial", "robot"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering",
+    "Topic :: System :: Hardware :: Hardware Drivers",
+]
+dependencies = [
+    "minimalmodbus>=2.0",
+    "pyserial>=3.5",
+]
+
+[project.urls]
+Homepage = "https://robotiq.com/support/2f-85-2f-140"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["robotiq*"]
